@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="420mm" height="1260mm" viewBox="0 0 1190.551 3571.653">
+  <title>Aturan 07 · Backup bersih, pemulihan teruji</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect id="Background" x="0.596" y="0" width="1190.551" height="3571.654" fill="#efb698"/>
+    <g id="Header">
+      <text transform="matrix(1 0 0 1 106.6 643.865)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="29.764" font-weight="bold" fill="#172423" letter-spacing="3.572"><tspan x="0" y="0">PRINSIP AIRGAP</tspan></text>
+      <text transform="matrix(1 0 0 1 1064.994 643.865)" x="3.572" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="29.764" font-weight="bold" fill="#172423" letter-spacing="3.572" text-anchor="end"><tspan x="3.572" y="0">DRC 2</tspan></text>
+    </g>
+    <line id="Separator1" x1="106.6" y1="691.865" x2="1068.565" y2="691.865" fill="#172423" stroke="#172423" stroke-width="2.3"/>
+    <g id="Title">
+      <text transform="matrix(1 0 0 1 106.6 768.865)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="29.764" font-weight="bold" fill="#172423" letter-spacing="2.381"><tspan x="0" y="0">ATURAN 07</tspan></text>
+      <g>
+        <text transform="matrix(1 0 0 1 100.647 913.866)" x="0" y="0" xml:space="preserve" font-family="&apos;Avenir Next&apos;, sans-serif" font-size="128.579" font-weight="bold" fill="#172423" letter-spacing="-4.8"><tspan x="0" y="0">Backup bersih,</tspan></text>
+        <text transform="matrix(1 0 0 1 101.838 1018.866)" x="0" y="0" xml:space="preserve" font-family="&apos;Avenir Next&apos;, sans-serif" font-size="100.006" font-weight="bold" fill="#172423" letter-spacing="-4.8"><tspan x="0" y="0">pemulihan teruji.</tspan></text>
+      </g>
+    </g>
+    <polygon points="113,1386 355,1272 1055,1363 813,1477" fill="#fff0d4" stroke="#23352e" stroke-width="3"/>
+    <polygon points="113,1386 113,1427 813,1518 813,1477" fill="#c98977" stroke="#23352e" stroke-width="3"/>
+    <polygon points="813,1477 813,1518 1055,1404 1055,1363" fill="#795457" stroke="#23352e" stroke-width="3"/>
+    <path d="M202.762 1370 L809.238 1451.54 M795.206 1439.62 L809.238 1451.54 L791.591 1458.641" fill="none" stroke="#655449" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="226.448,1299.5 320.448,1261.5 449.448,1278.5 355.448,1316.5" fill="#e7c6af" stroke="#23352e" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="226.448,1299.5 226.448,1345.5 355.448,1362.5 355.448,1316.5" fill="#ab8879" stroke="#23352e" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="355.448,1316.5 355.448,1362.5 449.448,1324.5 449.448,1278.5" fill="#715f55" stroke="#23352e" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M244.448 1322.5 L303.448 1330.5 M244.448 1335.5 L282.448 1340.5" fill="none" stroke="#f4dfc9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="441,1350 536,1312 719,1336 623,1376" fill="#b6c991" stroke="#23352e" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="469,1329 563,1291 692,1308 598,1346" fill="#e3e8bc" stroke="#23352e" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="469,1329 469,1375 598,1392 598,1346" fill="#aaba84" stroke="#23352e" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="598,1346 598,1392 692,1354 692,1308" fill="#56735f" stroke="#23352e" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M487 1352 L546 1360 M487 1365 L525 1370" fill="none" stroke="#f7efd1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="591.264" cy="1303.546" r="25" fill="#c8dfac" stroke="#23352e" stroke-width="3" stroke-linejoin="round"/>
+    <polyline points="580.264,1303.546 588.264,1311.546 603.264,1294.546" fill="none" stroke="#23352e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="729,1366.688 823,1328.688 952,1345.688 858,1383.688" fill="#f0c4ac" stroke="#23352e" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="729,1366.688 729,1412.688 858,1429.688 858,1383.688" fill="#c78977" stroke="#23352e" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="858,1383.688 858,1429.688 952,1391.688 952,1345.688" fill="#795457" stroke="#23352e" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M747 1389.688 L806 1397.688 M747 1402.688 L785 1407.688" fill="none" stroke="#f4dfc9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="847" cy="1335" r="25" fill="#edab93" stroke="#23352e" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M837 1325 L857 1345 M857 1325 L837 1345" fill="none" stroke="#23352e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 549 1224)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="30" font-weight="bold" fill="#23352e" text-anchor="middle"><tspan x="0" y="0">Titik bersih dipilih</tspan></text>
+    <line x1="546" y1="1230.51" x2="546" y2="1288.51" fill="none" stroke="#23352e" stroke-width="2.5"/>
+    <text transform="matrix(1 0 0 1 1035 1231.688)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="25" font-weight="bold" fill="#23352e" text-anchor="end"><tspan x="0" y="0">Terbaru gagal scan</tspan></text>
+    <polyline points="1035,1248.688 968,1248.688 915,1325.688" fill="none" stroke="#23352e" stroke-width="2.5"/>
+    <path d="M518 1392 L518 1502.057 C518 1511.317 521.333 1519.153 528 1525.564 L564 1558.688" fill="none" stroke="#56735f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7"/>
+    <polyline points="546,1557.482 565,1560.688 562,1541.455" fill="none" stroke="#56735f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="687" cy="1884" rx="249" ry="39" fill="#9f6556" opacity="0.19"/>
+    <polygon points="431,1779 551,1709 955,1761 835,1831" fill="#fff0d4" stroke="#23352e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="431,1779 431,1812 835,1864 835,1831" fill="#c98977" stroke="#23352e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="835,1831 835,1864 955,1794 955,1761" fill="#795457" stroke="#23352e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="564,1580 851,1617 851,1776 564,1739" fill="#394e44" stroke="#23352e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="564,1580 598,1559 885,1596 851,1617" fill="#e4e9c4" stroke="#23352e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="851,1617 885,1596 885,1755 851,1776" fill="#273c34" stroke="#23352e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="580,1600 835,1633 835,1755 580,1722" fill="#faf0d5" stroke="#23352e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="580,1600 835,1633 835,1666 580,1633" fill="#a8bd8a" stroke="#23352e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M597 1621 L682 1632 M597 1660 L714 1675 M597 1689 L729 1706" fill="none" stroke="#607665" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="805" cy="1697" r="17" fill="#c8dfac" stroke="#23352e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="798,1697 803,1702 813,1691" fill="none" stroke="#23352e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M690 1757 L690 1795 M746 1764 L746 1802 M672 1792 L759 1803" fill="none" stroke="#394e44" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 697 1924)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="30" font-weight="bold" fill="#23352e" text-anchor="middle"><tspan x="0" y="0">Uji restore</tspan></text>
+    <g id="Desc1">
+      <rect x="106.6" y="2188.866" width="279.945" height="48.813" fill="#172423"/>
+      <text transform="matrix(1 0 0 1 125.362 2222.297)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="23.811" font-weight="bold" fill="#efb698" letter-spacing="1.905"><tspan x="0" y="0">UJI PEMULIHAN</tspan></text>
+      <text transform="matrix(1 0 0 1 106.6 2298.866)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="41.669" fill="#172423"><tspan x="0" y="0">Pastikan backup bersih, lalu uji apakah</tspan></text>
+      <text transform="matrix(1 0 0 1 101.838 2381.866)" x="0" y="0" xml:space="preserve" font-family="&apos;Avenir Next&apos;, sans-serif" font-size="64" font-weight="bold" fill="#172423" letter-spacing="-1.786"><tspan x="0" y="0">sistem bisa pulih sepenuhnya.</tspan></text>
+      <text transform="matrix(1 0 0 1 106.6 2444.866)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="39.288" fill="#172423"><tspan x="0" y="0">Periksa juga apakah aplikasi berjalan </tspan><tspan x="0" y="48">dan datanya konsisten.</tspan></text>
+    </g>
+    <line id="Separator2" x1="106.421" y1="2540.881" x2="1068.387" y2="2540.881" fill="none" stroke="#172423" stroke-width="2.3"/>
+    <g id="Desc2">
+      <text transform="matrix(1 0 0 1 106.6 2638.866)" x="0" y="0" xml:space="preserve" font-family="&apos;Avenir Next&apos;, sans-serif" font-size="58.337" font-weight="bold" fill="#172423" letter-spacing="-1.905"><tspan x="0" y="0">Cara kerja di DRC 2</tspan></text>
+      <text transform="matrix(1 0 0 1 106.6 2702.866)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="40.479" fill="#172423"><tspan x="0" y="0">DRC 2 memindai backup image, lalu menguji </tspan><tspan x="0" y="55">restore dari salinan immutable sebelum </tspan><tspan x="0" y="110">lingkungan pemulihan dinyatakan siap.</tspan></text>
+    </g>
+    <line id="Separator3" x1="106.601" y1="2861.135" x2="1068.566" y2="2861.135" fill="#172423" stroke="#172423" stroke-width="2.3" opacity="0.85"/>
+    <g id="Footer">
+      <text transform="matrix(1 0 0 1 105.649 2927.481)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="27.383" font-weight="bold" fill="#172423" letter-spacing="2.381"><tspan x="0" y="0">NIST CSF 2.0</tspan></text>
+      <text transform="matrix(1 0 0 1 1065.233 2927.481)" x="2.381" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="27.383" font-weight="bold" fill="#172423" letter-spacing="2.381" text-anchor="end"><tspan x="2.381" y="0">DETECT · RECOVER</tspan></text>
+    </g>
+  </g>
+</svg>

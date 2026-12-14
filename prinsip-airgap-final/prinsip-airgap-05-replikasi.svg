@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="420mm" height="1260mm" viewBox="0 0 1190.551 3571.653">
+  <title>Aturan 05 · Replikasi data lewat jalur khusus</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect id="Background" x="0.596" y="0" width="1190.551" height="3571.654" fill="#b7dccb"/>
+    <g id="Header">
+      <text transform="matrix(1 0 0 1 106.6 643.865)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="29.764" font-weight="bold" fill="#172423" letter-spacing="3.572"><tspan x="0" y="0">PRINSIP AIRGAP</tspan></text>
+      <text transform="matrix(1 0 0 1 1064.994 643.865)" x="3.572" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="29.764" font-weight="bold" fill="#172423" letter-spacing="3.572" text-anchor="end"><tspan x="3.572" y="0">DRC 2</tspan></text>
+    </g>
+    <line id="Separator1" x1="106.6" y1="691.865" x2="1068.565" y2="691.865" fill="#172423" stroke="#172423" stroke-width="2.3"/>
+    <g id="Title">
+      <text transform="matrix(1 0 0 1 106.6 768.865)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="29.764" font-weight="bold" fill="#172423" letter-spacing="2.381"><tspan x="0" y="0">ATURAN 05</tspan></text>
+      <g>
+        <text transform="matrix(1 0 0 1 100.647 913.866)" x="0" y="0" xml:space="preserve" font-family="&apos;Avenir Next&apos;, sans-serif" font-size="128.579" font-weight="bold" fill="#172423" letter-spacing="-4.8"><tspan x="0" y="0">Replikasi data</tspan></text>
+        <text transform="matrix(1 0 0 1 101.838 1018.866)" x="0" y="0" xml:space="preserve" font-family="&apos;Avenir Next&apos;, sans-serif" font-size="100.006" font-weight="bold" fill="#172423" letter-spacing="-4.8"><tspan x="0" y="0">lewat jalur khusus.</tspan></text>
+      </g>
+    </g>
+    <g id="Illustration" font-family="Helvetica Neue, Arial, sans-serif" fill="#172423">
+      <g id="Data-sumber" stroke="#172423" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+        <ellipse cx="382" cy="1536" rx="248" ry="40" fill="#538879" opacity=".18" stroke="none"/>
+        <path d="M122 1411 411 1264 640 1365 350 1512Z" fill="#f8f1db"/>
+        <path d="M122 1411v34l228 101v-34Z" fill="#88b5a5"/>
+        <path d="M350 1512v34l290-147v-34Z" fill="#446c64"/>
+        <path d="M168 1393 414 1268 583 1344 335 1469Z" fill="#c3e2d1"/>
+        <path d="M180 1360 416 1240 561 1305 325 1425Z" fill="#fff6de"/>
+        <path d="M180 1360v22l145 65v-22Z" fill="#9dc2ad"/>
+        <path d="M325 1425v22l236-120v-22Z" fill="#52786d"/>
+        <path d="M251 1357l149-75m-129 88 123-62m-104 75 84-42" fill="none" stroke="#446c64" stroke-width="3"/>
+        <path d="M380 1367l81-41 41 18-82 41Z" fill="#88b5a5" stroke-width="2"/>
+        <path d="m400 1366 48-24m-34 30 48-24m-34 30 48-24" stroke="#172423" stroke-width="2.5"/>
+      </g>
+      <g id="Salinan-safehouse" stroke="#172423" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+        <ellipse cx="807" cy="1849" rx="250" ry="43" fill="#538879" opacity=".18" stroke="none"/>
+        <path d="M537 1720 825 1573 1055 1675 765 1822Z" fill="#f8f1db"/>
+        <path d="M537 1720v34l228 102v-34Z" fill="#88b5a5"/>
+        <path d="M765 1822v34l290-147v-34Z" fill="#446c64"/>
+        <path d="M583 1702 829 1577 998 1653 750 1778Z" fill="#88b5a5"/>
+        <path d="M595 1669 831 1549 976 1614 740 1734Z" fill="#fff6de"/>
+        <path d="M595 1669v22l145 65v-22Z" fill="#9dc2ad"/>
+        <path d="M740 1734v22l236-120v-22Z" fill="#52786d"/>
+        <path d="M666 1666l149-75m-129 88 123-62m-104 75 84-42" fill="none" stroke="#446c64" stroke-width="3"/>
+        <path d="M795 1676l81-41 41 18-82 41Z" fill="#88b5a5" stroke-width="2"/>
+        <path d="m815 1675 48-24m-34 30 48-24m-34 30 48-24" stroke="#172423" stroke-width="2.5"/>
+        <path d="M952 1694v-21c0-19 31-31 31-8v15l-7 4v-16c0-13-16-7-16 4v18Z" fill="#fff6de" stroke-width="2.5"/>
+        <path d="m946 1697 43-21v39l-43 22Z" fill="#ebba59" stroke-width="3"/>
+        <path d="M967 1703v12" stroke-width="4"/>
+      </g>
+      <g id="Pencocokan-hash">
+        <path d="M492 1390l55 49 35 72m191 69-42-26-74-15" fill="none" stroke="#446c64" stroke-width="3" stroke-dasharray="6 8"/>
+        <circle cx="610" cy="1530" r="46" fill="#b7dccb" stroke="#172423" stroke-width="3"/>
+        <path d="m587 1530 16 15 30-34" fill="none" stroke="#172423" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="610" y="1605" font-size="27" font-weight="700" text-anchor="middle">Hash cocok</text>
+      </g>
+      <g id="Label-data" font-size="30" font-weight="700">
+        <text x="107" y="1236">Data sumber</text>
+        <path d="M107 1253h152l40 47" fill="none" stroke="#172423" stroke-width="2.5"/>
+        <text x="1067" y="1920" text-anchor="end">Salinan terenkripsi</text>
+        <path d="M1067 1871H964l-50-49" fill="none" stroke="#172423" stroke-width="2.5"/>
+      </g>
+    </g>
+    <g id="Desc1">
+      <rect x="106.6" y="2188.866" width="279.945" height="48.813" fill="#172423"/>
+      <text transform="matrix(1 0 0 1 125.362 2222.297)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="23.811" font-weight="bold" fill="#b7dccb" letter-spacing="1.905"><tspan x="0" y="0">SYARAT TRANSFER</tspan></text>
+      <text transform="matrix(1 0 0 1 106.6 2298.866)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="41.669" fill="#172423"><tspan x="0" y="0">Setiap transfer harus diautentikasi, </tspan></text>
+      <text transform="matrix(1 0 0 1 101.838 2381.866)" x="0" y="0" xml:space="preserve" font-family="&apos;Avenir Next&apos;, sans-serif" font-size="68" font-weight="bold" fill="#172423" letter-spacing="-1.786"><tspan x="0" y="0">dienkripsi dan diperiksa,</tspan></text>
+      <text transform="matrix(1 0 0 1 106.6 2444.866)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="39.288" fill="#172423"><tspan x="0" y="0">serta dibatasi dan dicatat untuk audit. </tspan><tspan x="0" y="48">Izin transfer tidak memberi hak admin.</tspan></text>
+    </g>
+    <line id="Separator2" x1="106.421" y1="2540.881" x2="1068.387" y2="2540.881" fill="none" stroke="#172423" stroke-width="2.3"/>
+    <g id="Desc2">
+      <text transform="matrix(1 0 0 1 106.6 2638.866)" x="0" y="0" xml:space="preserve" font-family="&apos;Avenir Next&apos;, sans-serif" font-size="58.337" font-weight="bold" fill="#172423" letter-spacing="-1.905"><tspan x="0" y="0">Cara kerja di DRC 2</tspan></text>
+      <text transform="matrix(1 0 0 1 106.6 2702.866)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="40.479" fill="#172423"><tspan x="0" y="0">Replikasi database memakai jalur khusus. </tspan><tspan x="0" y="55">Data yang lewat clean room dienkripsi. Hash </tspan><tspan x="0" y="110">diperiksa sebelum dan sesudah transfer.</tspan></text>
+    </g>
+    <line id="Separator3" x1="106.601" y1="2861.135" x2="1068.566" y2="2861.135" fill="#172423" stroke="#172423" stroke-width="2.3" opacity="0.85"/>
+    <g id="Footer">
+      <text transform="matrix(1 0 0 1 105.649 2927.481)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="27.383" font-weight="bold" fill="#172423" letter-spacing="2.381"><tspan x="0" y="0">NIST CSF 2.0</tspan></text>
+      <text transform="matrix(1 0 0 1 1065.233 2927.481)" x="2.381" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="27.383" font-weight="bold" fill="#172423" letter-spacing="2.381" text-anchor="end"><tspan x="2.381" y="0">PROTECT · DETECT</tspan></text>
+    </g>
+  </g>
+</svg>

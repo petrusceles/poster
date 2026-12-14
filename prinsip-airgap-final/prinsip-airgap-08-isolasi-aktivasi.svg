@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="420mm" height="1260mm" viewBox="0 0 1190.551 3571.653">
+  <title>Aturan 08 · Safehouse tetap terisolasi saat aktivasi</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect id="Background" x="0.596" y="0" width="1190.551" height="3571.654" fill="#edb5aa"/>
+    <g id="Header">
+      <text transform="matrix(1 0 0 1 106.6 643.865)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="29.764" font-weight="bold" fill="#172423" letter-spacing="3.572"><tspan x="0" y="0">PRINSIP AIRGAP</tspan></text>
+      <text transform="matrix(1 0 0 1 1064.994 643.865)" x="3.572" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="29.764" font-weight="bold" fill="#172423" letter-spacing="3.572" text-anchor="end"><tspan x="3.572" y="0">DRC 2</tspan></text>
+    </g>
+    <line id="Separator1" x1="106.6" y1="691.865" x2="1068.565" y2="691.865" fill="#172423" stroke="#172423" stroke-width="2.3"/>
+    <g id="Title">
+      <text transform="matrix(1 0 0 1 106.6 768.865)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="29.764" font-weight="bold" fill="#172423" letter-spacing="2.381"><tspan x="0" y="0">ATURAN 08</tspan></text>
+      <g>
+        <text transform="matrix(1 0 0 1 100.647 913.866)" x="0" y="0" xml:space="preserve" font-family="&apos;Avenir Next&apos;, sans-serif" font-size="99" font-weight="bold" fill="#172423" letter-spacing="-4.8"><tspan x="0" y="0">Isolasi tetap berlaku</tspan></text>
+        <text transform="matrix(1 0 0 1 101.838 1018.866)" x="0" y="0" xml:space="preserve" font-family="&apos;Avenir Next&apos;, sans-serif" font-size="100.006" font-weight="bold" fill="#172423" letter-spacing="-4.8"><tspan x="0" y="0">saat aktivasi.</tspan></text>
+      </g>
+    </g>
+    <polygon points="153,1476 273,1399 602,1445 482,1522" fill="#f7dec0" stroke="#252e2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="153,1476 153,1521 482,1567 482,1522" fill="#c68a7d" stroke="#252e2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="482,1522 482,1567 602,1490 602,1445" fill="#815b5e" stroke="#252e2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="177,1470 177,1282 273,1219 579,1262 579,1449 483,1511" fill="#b9c9ac" fill-opacity="0.58" stroke="#252e2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M177 1282 L483 1325 L579 1262 M483 1325 L483 1511 M273 1219 L273 1407" fill="none" stroke="#50685d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="177,1282 273,1219 579,1262 483,1325" fill="#edf0d2" fill-opacity="0.65" stroke="#252e2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="291.225,1346.5 408.225,1362.5 408.225,1485.5 291.225,1469.5" fill="#e7c9a8" stroke="#252e2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="291.225,1346.5 328.225,1322.5 445.225,1338.5 408.225,1362.5" fill="#fff0d1" stroke="#252e2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="408.225,1362.5 445.225,1338.5 445.225,1461.5 408.225,1485.5" fill="#607465" stroke="#252e2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M304.225 1368.5 L396.225 1381.5 L396.225 1407.5 L304.225 1394.5 Z M304.225 1406.5 L396.225 1419.5 L396.225 1445.5 L304.225 1432.5 Z" fill="#41564d" stroke="#252e2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M316.225 1383.5 L350.225 1388.5 M316.225 1421.5 L350.225 1426.5" fill="none" stroke="#e9ecd0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="177,1282 483,1325 483,1511 177,1470" fill="#d8e7d6" fill-opacity="0.21" stroke="#252e2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M196 1383 L297 1318 M196 1421 L259 1380" fill="none" stroke="#f3efdc" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+    <path d="M503 1366 L552 1373 L552 1405 C552 1420 540 1433 526 1440 C511 1430 503 1416 503 1401 Z" fill="#c9d5a4" stroke="#252e2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="514,1404 523,1413 539,1395" fill="none" stroke="#252e2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="503,1745 646,1661 1061,1719 918,1804" fill="#f7dec0" stroke="#252e2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="503,1745 503,1789 918,1848 918,1804" fill="#c68a7d" stroke="#252e2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="918,1804 918,1848 1061,1763 1061,1719" fill="#815b5e" stroke="#252e2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="541.987,1738.532 651.976,1673.845 1020.632,1725.599 908.684,1788.346" fill="#e0ad98" stroke="#252e2a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="637,1557 824,1583 824,1732 637,1706" fill="#c8998f" stroke="#252e2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="637,1557 690,1525 877,1551 824,1583" fill="#fff0d1" stroke="#252e2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="824,1583 877,1551 877,1700 824,1732" fill="#745a59" stroke="#252e2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="655,1580 803,1601 803,1690 655,1669" fill="#43554d" stroke="#252e2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="674,1627 698,1631 710,1616 727,1640 747,1623 784,1628" fill="none" stroke="#dbdfae" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="656" y1="1682" x2="761" y2="1697" fill="none" stroke="#815b5e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="849,1737 918,1746 945,1730" fill="none" stroke="#597465" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="931" cy="1686.845" r="13" fill="#fff0d1" stroke="#252e2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="965" cy="1690.845" r="12" fill="#fff0d1" stroke="#252e2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M912 1723.845 L912 1715.845 C912 1703.845 920 1697.845 931 1698.845 C942 1700.845 950 1708.845 950 1720.845 L950 1728.845 Z M950 1728.845 L950 1720.845 C950 1709.845 956 1703.845 965 1704.845 C975 1706.845 982 1713.845 982 1724.845 L982 1732.845 Z" fill="#b8caa1" stroke="#252e2a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 107 1169)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="31" font-weight="bold" fill="#252e2a"><tspan x="0" y="0">Safehouse tetap terisolasi</tspan></text>
+    <polyline points="107,1186 226,1186 274,1217" fill="none" stroke="#252e2a" stroke-width="2.5"/>
+    <text transform="matrix(1 0 0 1 1065 1478)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="29" font-weight="bold" fill="#252e2a" text-anchor="end"><tspan x="0" y="0">DC dipulihkan</tspan></text>
+    <polyline points="1065,1496 877,1496 800.875,1554" fill="none" stroke="#252e2a" stroke-width="2.5"/>
+    <text transform="matrix(1 0 0 1 1065 1926)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="28" font-weight="bold" fill="#252e2a" text-anchor="end"><tspan x="0" y="0">Akses nasabah dibuka bertahap</tspan></text>
+    <polyline points="1065,1897 1006,1897 966,1761" fill="none" stroke="#252e2a" stroke-width="2.5"/>
+    <g id="Desc1">
+      <rect x="106.6" y="2188.866" width="279.945" height="48.813" fill="#172423"/>
+      <text transform="matrix(1 0 0 1 125.362 2222.297)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="23.811" font-weight="bold" fill="#edb5aa" letter-spacing="1.905"><tspan x="0" y="0">SAAT AKTIVASI</tspan></text>
+      <text transform="matrix(1 0 0 1 106.6 2298.866)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="41.669" fill="#172423"><tspan x="0" y="0">Saat DC sedang dipulihkan,</tspan></text>
+      <text transform="matrix(1 0 0 1 101.838 2381.866)" x="0" y="0" xml:space="preserve" font-family="&apos;Avenir Next&apos;, sans-serif" font-size="66" font-weight="bold" fill="#172423" letter-spacing="-1.786"><tspan x="0" y="0">safehouse tetap terisolasi</tspan></text>
+      <text transform="matrix(1 0 0 1 106.6 2444.866)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="39.288" fill="#172423"><tspan x="0" y="0">dari trafik nasabah dan sistem produksi </tspan><tspan x="0" y="48">yang sedang dipulihkan.</tspan></text>
+    </g>
+    <line id="Separator2" x1="106.421" y1="2540.881" x2="1068.387" y2="2540.881" fill="none" stroke="#172423" stroke-width="2.3"/>
+    <g id="Desc2">
+      <text transform="matrix(1 0 0 1 106.6 2638.866)" x="0" y="0" xml:space="preserve" font-family="&apos;Avenir Next&apos;, sans-serif" font-size="58.337" font-weight="bold" fill="#172423" letter-spacing="-1.905"><tspan x="0" y="0">Cara kerja di DRC 2</tspan></text>
+      <text transform="matrix(1 0 0 1 106.6 2702.866)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="40.479" fill="#172423"><tspan x="0" y="0">DRC 2 beralih ke sistem pemulihan secara </tspan><tspan x="0" y="55">bertahap. Akses diuji lewat jaringan terbatas </tspan><tspan x="0" y="110">sebelum layanan dibuka untuk nasabah.</tspan></text>
+    </g>
+    <line id="Separator3" x1="106.601" y1="2861.135" x2="1068.566" y2="2861.135" fill="#172423" stroke="#172423" stroke-width="2.3" opacity="0.85"/>
+    <g id="Footer">
+      <text transform="matrix(1 0 0 1 105.649 2927.481)" x="0" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="27.383" font-weight="bold" fill="#172423" letter-spacing="2.381"><tspan x="0" y="0">NIST CSF 2.0</tspan></text>
+      <text transform="matrix(1 0 0 1 1065.233 2927.481)" x="2.381" y="0" xml:space="preserve" font-family="&apos;Helvetica Neue&apos;, sans-serif" font-size="27.383" font-weight="bold" fill="#172423" letter-spacing="2.381" text-anchor="end"><tspan x="2.381" y="0">RESPOND · PROTECT</tspan></text>
+    </g>
+  </g>
+</svg>
