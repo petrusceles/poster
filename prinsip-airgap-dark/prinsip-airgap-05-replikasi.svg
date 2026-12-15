@@ -5,7 +5,7 @@
     <rect id="Background" x="0.596" y="0" width="1190.551" height="3571.654" fill="#202e2b" />
     <g id="Header">
       <text transform="matrix(1 0 0 1 106.6 643.865)" x="0" y="0" xml:space="preserve" font-family="'Helvetica Neue', sans-serif" font-size="29.764" font-weight="bold" fill="#ece8df" letter-spacing="3.572"><tspan x="0" y="0">PRINSIP AIRGAP</tspan></text>
-      <text transform="matrix(1 0 0 1 1064.994 643.865)" x="3.572" y="0" xml:space="preserve" font-family="'Helvetica Neue', sans-serif" font-size="29.764" font-weight="bold" fill="#ece8df" letter-spacing="3.572" text-anchor="end"><tspan x="3.572" y="0">DRC 2</tspan></text>
+      <text transform="matrix(1 0 0 1 1064.994 643.865)" x="3.572" y="0" xml:space="preserve" font-family="'Helvetica Neue', sans-serif" font-size="29.764" font-weight="bold" fill="#ece8df" letter-spacing="3.572" text-anchor="end"><tspan x="3.572" y="0">DRC</tspan></text>
     </g>
     <line id="Separator1" x1="106.6" y1="691.865" x2="1068.565" y2="691.865" fill="#172423" stroke="#83a698" stroke-width="2.3" />
     <g id="Title">
@@ -67,7 +67,7 @@
     </g>
     <line id="Separator2" x1="106.421" y1="2540.881" x2="1068.387" y2="2540.881" fill="none" stroke="#83a698" stroke-width="2.3" />
     <g id="Desc2">
-      <text transform="matrix(1 0 0 1 106.6 2638.866)" x="0" y="0" xml:space="preserve" font-family="'Avenir Next', sans-serif" font-size="58.337" font-weight="bold" fill="#ece8df" letter-spacing="-1.905"><tspan x="0" y="0">Cara kerja di DRC 2</tspan></text>
+      <text transform="matrix(1 0 0 1 106.6 2638.866)" x="0" y="0" xml:space="preserve" font-family="'Avenir Next', sans-serif" font-size="58.337" font-weight="bold" fill="#ece8df" letter-spacing="-1.905"><tspan x="0" y="0">Cara kerja di DRC</tspan></text>
       <text transform="matrix(1 0 0 1 106.6 2702.866)" x="0" y="0" xml:space="preserve" font-family="'Helvetica Neue', sans-serif" font-size="40.479" fill="#ece8df"><tspan x="0" y="0">Replikasi database memakai jalur khusus. </tspan><tspan x="0" y="55">Data yang lewat clean room dienkripsi. Hash </tspan><tspan x="0" y="110">diperiksa sebelum dan sesudah transfer.</tspan></text>
     </g>
     <line id="Separator3" x1="106.601" y1="2861.135" x2="1068.566" y2="2861.135" fill="#172423" stroke="#83a698" stroke-width="2.3" opacity="0.85" />
