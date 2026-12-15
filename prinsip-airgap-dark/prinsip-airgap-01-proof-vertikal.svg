@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="1260mm" viewBox="0 0 1190.551 3571.653">
+<svg xmlns="http://www.w3.org/2000/svg" width="945mm" height="2985mm" viewBox="0 -94.488174603 1190.551 3760.629349206">
   <title>Aturan 01 · Pemulihan terpisah dari produksi</title>
   <g id="Layer_1" data-name="Layer 1">
-    <rect id="Background" x="0.596" y="0" width="1190.551" height="3571.654" fill="#2c2922" />
+    <rect id="Background" x="0" y="-94.488174603" width="1190.551" height="3760.629349206" fill="#2c2922" />
     <g id="Header">
       <text transform="matrix(1 0 0 1 106.6 643.865)" x="0" y="0" xml:space="preserve" font-family="'Helvetica Neue', sans-serif" font-size="29.764" font-weight="bold" fill="#ece8df" letter-spacing="3.572"><tspan x="0" y="0">PRINSIP AIRGAP</tspan></text>
       <text transform="matrix(1 0 0 1 1064.994 643.865)" x="3.572" y="0" xml:space="preserve" font-family="'Helvetica Neue', sans-serif" font-size="29.764" font-weight="bold" fill="#ece8df" letter-spacing="3.572" text-anchor="end"><tspan x="3.572" y="0">DRC</tspan></text>
