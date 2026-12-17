@@ -4,7 +4,7 @@
   <g id="Layer_1" data-name="Layer 1">
     <rect id="Background" x="0" y="-94.488174603" width="1190.551" height="3760.629349206" fill="#202e2b" />
     <g id="Header">
-      <text transform="matrix(1 0 0 1 106.6 643.865)" x="0" y="0" xml:space="preserve" font-family="'Helvetica Neue', sans-serif" font-size="29.764" font-weight="bold" fill="#ece8df" letter-spacing="3.572"><tspan x="0" y="0">PRINSIP AIRGAP</tspan></text>
+      <text transform="matrix(1 0 0 1 106.6 643.865)" x="0" y="0" xml:space="preserve" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="33" font-weight="800" fill="#ece8df" letter-spacing="2.5"><tspan x="0" y="0">10 Guidance Principle Airgap</tspan></text>
       <text transform="matrix(1 0 0 1 1064.994 643.865)" x="3.572" y="0" xml:space="preserve" font-family="'Helvetica Neue', sans-serif" font-size="29.764" font-weight="bold" fill="#ece8df" letter-spacing="3.572" text-anchor="end"><tspan x="3.572" y="0">DRC</tspan></text>
     </g>
     <line id="Separator1" x1="106.6" y1="691.865" x2="1068.565" y2="691.865" fill="#172423" stroke="#83a698" stroke-width="2.3" />
